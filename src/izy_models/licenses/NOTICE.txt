@@ -1,0 +1,15 @@
+izy-models redistribuye, sin modificar sus pesos salvo la cuantización indicada,
+los siguientes modelos de terceros:
+
+- bge-m3 (BAAI/bge-m3, https://huggingface.co/BAAI/bge-m3) — MIT.
+  Exportado a ONNX y cuantizado a int8 (pooling CLS + normalización L2 dentro del grafo).
+  Licencia: bge-m3-MIT.txt
+
+- PP-OCRv5 latin, modelo de reconocimiento (PaddleOCR, https://github.com/PaddlePaddle/PaddleOCR)
+  — Apache License 2.0. Versión ONNX tomada de https://huggingface.co/monkt/paddleocr-onnx
+  (languages/latin/rec.onnx + dict.txt).
+  Copyright (c) PaddlePaddle Authors. Licencia: PP-OCRv5-Apache-2.0.txt
+
+- Whisper base (openai/whisper, https://github.com/openai/whisper) — MIT.
+  Conversión CTranslate2 int8 de Systran (https://huggingface.co/Systran/faster-whisper-base) — MIT.
+  Licencia: whisper-base-MIT.txt

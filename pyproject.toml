@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "izy-models"
+version = "1.0.0"
+description = "Modelos locales del RAG de IzyTesting: bge-m3 (ONNX int8), PP-OCRv5 latin y Whisper base (int8)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE", "src/izy_models/licenses/*"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/jamesleonardomartinez/izy-models"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+izy_models = ["models/**/*", "licenses/*"]

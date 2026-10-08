@@ -1,0 +1,6 @@
+# Los modelos solo viajan dentro del wheel (GitHub Release), nunca en git.
+src/izy_models/models/
+dist/
+build/
+*.egg-info/
+__pycache__/
