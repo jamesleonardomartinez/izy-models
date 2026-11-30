@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "izy-models"
-version = "1.0.0"
-description = "Modelos locales del RAG de IzyTesting: bge-m3 (ONNX int8), PP-OCRv5 latin y Whisper base (int8)."
+version = "1.1.0"
+description = "Modelos locales del RAG de IzyTesting: bge-m3 y arctic-embed-m-v2.0 (ONNX int8), PP-OCRv5 latin y Whisper base (int8)."
 readme = "README.md"
 requires-python = ">=3.8"
 license = "MIT"
