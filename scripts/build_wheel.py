@@ -1,6 +1,6 @@
 """Copia los modelos al paquete y construye el wheel.
 
-Los modelos no se versionan en git (pesan ~0.74 GB): viven solo dentro del
+Los modelos no se versionan en git (pesan ~1.07 GB): viven solo dentro del
 wheel, que se publica como asset de un GitHub Release.
 
 Uso:
@@ -23,6 +23,9 @@ FILES = [
     ("bge-m3-onnx/int8/model.onnx", "bge-m3-onnx/int8/model.onnx"),
     ("bge-m3-onnx/tokenizer.json", "bge-m3-onnx/tokenizer.json"),
     ("bge-m3-onnx/rag_model.json", "bge-m3-onnx/rag_model.json"),
+    ("arctic-m-v2-onnx/int8/model.onnx", "arctic-m-v2-onnx/int8/model.onnx"),
+    ("arctic-m-v2-onnx/tokenizer.json", "arctic-m-v2-onnx/tokenizer.json"),
+    ("arctic-m-v2-onnx/rag_model.json", "arctic-m-v2-onnx/rag_model.json"),
     ("ocr/ppocrv5-latin/rec.onnx", "ocr/ppocrv5-latin/rec.onnx"),
     ("ocr/ppocrv5-latin/dict.txt", "ocr/ppocrv5-latin/dict.txt"),
     ("whisper-base/model.bin", "whisper-base/model.bin"),

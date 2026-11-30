@@ -6,6 +6,7 @@ mecanismo que los modelos de spaCy). Solo datos: no trae código de inferencia.
 | Modelo | Carpeta | Uso |
 |---|---|---|
 | bge-m3, ONNX int8 | `izy_models.BGE_M3_DIR` | Embeddings de texto (1024 dims) |
+| arctic-embed-m-v2.0, ONNX int8 | `izy_models.ARCTIC_M_V2_DIR` | Embeddings de texto (768 dims, prefijo `query: `) |
 | PP-OCRv5 latin | `izy_models.OCR_DIR` | OCR en español (RapidOCR) |
 | Whisper base, int8 (faster-whisper) | `izy_models.WHISPER_DIR` | Transcripción de audio/video |
 
@@ -27,6 +28,7 @@ que los cambios de código no vuelvan a descargarlo.
 import izy_models
 
 izy_models.BGE_M3_DIR   # .../izy_models/models/bge-m3-onnx (int8/model.onnx, tokenizer.json)
+izy_models.ARCTIC_M_V2_DIR  # .../izy_models/models/arctic-m-v2-onnx (int8/model.onnx, tokenizer.json)
 izy_models.OCR_DIR      # .../izy_models/models/ocr/ppocrv5-latin (rec.onnx, dict.txt)
 izy_models.WHISPER_DIR  # .../izy_models/models/whisper-base
 ```
